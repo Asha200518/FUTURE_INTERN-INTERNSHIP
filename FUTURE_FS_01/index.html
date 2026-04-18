@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Future Interns Task 1</title>
+    <style>
+      body {
+        font-family: "Segoe UI", sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+      }
+      nav {
+        background: #333;
+        color: white;
+        padding: 1rem;
+        text-align: center;
+      }
+      header {
+        padding: 50px;
+        text-align: center;
+        background: #f4f4f4;
+      }
+      .container {
+        padding: 20px;
+        max-width: 800px;
+        margin: auto;
+      }
+      .project-card {
+        border: 1px solid #ddd;
+        padding: 15px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      input,
+      textarea,
+      button {
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+      }
+      button {
+        background: #007bff;
+        color: white;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>My Professional Portfolio</nav>
+    <header>
+      <h1>Asha M</h1>
+      <p>Computer Science Student | Web Development Intern</p>
+    </header>
+    <div class="container">
+      <h2>Skills</h2>
+      <p>HTML, CSS, JavaScript, Java, AI/ML</p>
+
+      <h2>Projects</h2>
+      <div class="project-card">
+        <h3>Deepfake Video Detection</h3>
+        <p>
+          A hybrid CNN-LSTM architecture for real-time social media detection.
+        </p>
+      </div>
+
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Your Message" rows="4"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </body>
+</html>

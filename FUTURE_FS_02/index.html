@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mini CRM | Task 2</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 20px;
+        background-color: #f4f7f6;
+      }
+      .lead-card {
+        background: white;
+        padding: 15px;
+        margin: 10px 0;
+        border-radius: 5px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      .status {
+        font-weight: bold;
+        color: #007bff;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Lead Management Dashboard</h1>
+    <div id="lead-list"></div>
+
+    <script>
+      // Fetches and displays the leads [cite: 88, 92]
+      async function loadLeads() {
+        const response = await fetch("/api/leads");
+        const data = await response.json();
+        const container = document.getElementById("lead-list");
+        container.innerHTML = data
+          .map(
+            (lead) => `
+                <div class="lead-card">
+                    <p><strong>Name:</strong> ${lead.name}</p>
+                    <p><strong>Email:</strong> ${lead.email}</p>
+                    <p><strong>Status:</strong> <span class="status">${lead.status}</span></p>
+                </div>
+            `,
+          )
+          .join("");
+      }
+      loadLeads();
+    </script>
+  </body>
+</html>
